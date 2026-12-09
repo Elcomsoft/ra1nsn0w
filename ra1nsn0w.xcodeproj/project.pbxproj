@@ -12,8 +12,6 @@
 		2A24F8652B5F0EB600DEC781 /* ra1nsn0w_argparser.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A24F81A2B5EE02C00DEC781 /* ra1nsn0w_argparser.cpp */; };
 		2A4C88242DF7F6FB0010BA7E /* libirecovery-1.0.5.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A4C88232DF7F6FB0010BA7E /* libirecovery-1.0.5.dylib */; };
 		2A4C88252DF7F6FB0010BA7E /* libirecovery-1.0.5.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 2A4C88232DF7F6FB0010BA7E /* libirecovery-1.0.5.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		2A54D4C12E2FCD3200161318 /* libcrypto.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AD2CFC52971E74600F8D5E4 /* libcrypto.3.dylib */; };
-		2A54D4C22E2FCD3200161318 /* libcrypto.3.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 2AD2CFC52971E74600F8D5E4 /* libcrypto.3.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		2A5B337D2A55E17400763907 /* libtsschecker.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A9F8E3729B3949E00D57851 /* libtsschecker.0.dylib */; };
 		2A5B337E2A55E17400763907 /* libtsschecker.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 2A9F8E3729B3949E00D57851 /* libtsschecker.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		2A5B33822A55E19100763907 /* libpatchfinder.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 87F83B4C26986486006D5C45 /* libpatchfinder.0.dylib */; };
@@ -24,8 +22,6 @@
 		2A5B33872A55E1A700763907 /* libimg4tool.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 87EBA73D2377362600AB878C /* libimg4tool.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		2A5B33882A55E1B400763907 /* libimg1tool.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A96E7DD2A52BB59005255C0 /* libimg1tool.0.dylib */; };
 		2A5B33892A55E1B400763907 /* libimg1tool.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 2A96E7DD2A52BB59005255C0 /* libimg1tool.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		2A5B338B2A55E1C600763907 /* libplist-2.0.4.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A5B338A2A55E1C600763907 /* libplist-2.0.4.dylib */; };
-		2A5B338C2A55E1C600763907 /* libplist-2.0.4.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 2A5B338A2A55E1C600763907 /* libplist-2.0.4.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		2A5B338F2A55E1DC00763907 /* libfragmentzip.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 87EBA73A23772B9900AB878C /* libfragmentzip.0.dylib */; };
 		2A5B33902A55E1DC00763907 /* libfragmentzip.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 87EBA73A23772B9900AB878C /* libfragmentzip.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		2A5B33912A55E1E700763907 /* libgeneral.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 87EBA7192376F39400AB878C /* libgeneral.0.dylib */; };
@@ -48,6 +44,10 @@
 		2A9207C8307DBD7C00B08BF1 /* ra1nsn0w_patch.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 87DE5F4B2CA00EA400F854BD /* ra1nsn0w_patch.cpp */; };
 		2A9207C9307DBD9D00B08BF1 /* libimg3tool.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 87F83B57269D8579006D5C45 /* libimg3tool.0.dylib */; };
 		2A9207CA307DBD9D00B08BF1 /* libimg3tool.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 87F83B57269D8579006D5C45 /* libimg3tool.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		2ACDBE0E30AB135C002DE42F /* libplist-2.0.12.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 2ACDBE0D30AB135C002DE42F /* libplist-2.0.12.dylib */; };
+		2ACDBE0F30AB135C002DE42F /* libplist-2.0.12.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 2ACDBE0D30AB135C002DE42F /* libplist-2.0.12.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		2ACDBE1130AB1367002DE42F /* libcrypto.4.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 2ACDBE1030AB1367002DE42F /* libcrypto.4.dylib */; };
+		2ACDBE1230AB1367002DE42F /* libcrypto.4.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 2ACDBE1030AB1367002DE42F /* libcrypto.4.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		876724F82B5FB9600036188D /* ra1nsn0w_plugins.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A24F8182B5EDB8B00DEC781 /* ra1nsn0w_plugins.cpp */; };
 		879FE9E02DDE161400654386 /* libfwkeyfetch.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 879FE9DF2DDE161400654386 /* libfwkeyfetch.0.dylib */; };
 		879FE9E12DDE161400654386 /* libfwkeyfetch.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 879FE9DF2DDE161400654386 /* libfwkeyfetch.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
@@ -63,10 +63,6 @@
 		879FE9EB2DDE1D6200654386 /* libimg3tool.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 87F83B57269D8579006D5C45 /* libimg3tool.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		879FE9EC2DDE1D6900654386 /* libimg4tool.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 87EBA73D2377362600AB878C /* libimg4tool.0.dylib */; };
 		879FE9ED2DDE1D6900654386 /* libimg4tool.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 87EBA73D2377362600AB878C /* libimg4tool.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		87BCA5D030B2C2C2006167DA /* libRamdiskPatcher.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 87BCA5CF30B2C2C2006167DA /* libRamdiskPatcher.0.dylib */; };
-		87BCA5D130B2C2C2006167DA /* libRamdiskPatcher.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 87BCA5CF30B2C2C2006167DA /* libRamdiskPatcher.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		87BCA5D330B2C2CE006167DA /* libramdisk.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 87BCA5D230B2C2CE006167DA /* libramdisk.0.dylib */; };
-		87BCA5D430B2C2CE006167DA /* libramdisk.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 87BCA5D230B2C2CE006167DA /* libramdisk.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		87DE5F3F2CA000A700F854BD /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 87DE5F3E2CA000A700F854BD /* main.cpp */; };
 		87DE5F422CA00C9900F854BD /* ra1nsn0w_argparser.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A24F81A2B5EE02C00DEC781 /* ra1nsn0w_argparser.cpp */; };
 		87DE5F432CA00C9900F854BD /* ra1nsn0w_plugins.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2A24F8182B5EDB8B00DEC781 /* ra1nsn0w_plugins.cpp */; };
@@ -98,19 +94,17 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				2A5B338C2A55E1C600763907 /* libplist-2.0.4.dylib in Embed Libraries */,
 				2A5B33892A55E1B400763907 /* libimg1tool.0.dylib in Embed Libraries */,
-				87BCA5D130B2C2C2006167DA /* libRamdiskPatcher.0.dylib in Embed Libraries */,
 				2A5B33852A55E19D00763907 /* libimg3tool.0.dylib in Embed Libraries */,
 				2A5B33922A55E1E700763907 /* libgeneral.0.dylib in Embed Libraries */,
 				2A4C88252DF7F6FB0010BA7E /* libirecovery-1.0.5.dylib in Embed Libraries */,
 				2A5B33832A55E19100763907 /* libpatchfinder.0.dylib in Embed Libraries */,
-				2A54D4C22E2FCD3200161318 /* libcrypto.3.dylib in Embed Libraries */,
 				2A5B33872A55E1A700763907 /* libimg4tool.0.dylib in Embed Libraries */,
-				87BCA5D430B2C2CE006167DA /* libramdisk.0.dylib in Embed Libraries */,
+				2ACDBE0F30AB135C002DE42F /* libplist-2.0.12.dylib in Embed Libraries */,
 				2A5B33902A55E1DC00763907 /* libfragmentzip.0.dylib in Embed Libraries */,
 				2A5B337E2A55E17400763907 /* libtsschecker.0.dylib in Embed Libraries */,
 				879FE9E52DDE1A3600654386 /* libfwkeyfetch.0.dylib in Embed Libraries */,
+				2ACDBE1230AB1367002DE42F /* libcrypto.4.dylib in Embed Libraries */,
 			);
 			name = "Embed Libraries";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -214,6 +208,8 @@
 		2A9207BD307DBD3700B08BF1 /* libinsn.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libinsn.0.dylib; path = ../../../../usr/local/lib/libinsn.0.dylib; sourceTree = "<group>"; };
 		2A96E7DD2A52BB59005255C0 /* libimg1tool.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libimg1tool.0.dylib; path = ../../../../usr/local/lib/libimg1tool.0.dylib; sourceTree = "<group>"; };
 		2A9F8E3729B3949E00D57851 /* libtsschecker.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libtsschecker.0.dylib; path = ../../../../usr/local/lib/libtsschecker.0.dylib; sourceTree = "<group>"; };
+		2ACDBE0D30AB135C002DE42F /* libplist-2.0.12.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libplist-2.0.12.dylib"; path = "../../../../usr/local/lib/libplist-2.0.12.dylib"; sourceTree = "<group>"; };
+		2ACDBE1030AB1367002DE42F /* libcrypto.4.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libcrypto.4.dylib; path = ../../../../usr/local/lib/libcrypto.4.dylib; sourceTree = "<group>"; };
 		2AD2CFC52971E74600F8D5E4 /* libcrypto.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libcrypto.3.dylib; path = ../../../../usr/local/lib/libcrypto.3.dylib; sourceTree = "<group>"; };
 		87091E4C266E307C00C7C66C /* iOSDevice.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; name = iOSDevice.hpp; path = include/ra1nsn0w/iOSDevice.hpp; sourceTree = SOURCE_ROOT; };
 		87091E4D266E307C00C7C66C /* ra1nsn0w.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; name = ra1nsn0w.hpp; path = include/ra1nsn0w/ra1nsn0w.hpp; sourceTree = SOURCE_ROOT; };
@@ -221,8 +217,6 @@
 		872846DE25AEF81E00385BCA /* libplist-2.0.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libplist-2.0.3.dylib"; path = "../../../../usr/local/lib/libplist-2.0.3.dylib"; sourceTree = "<group>"; };
 		87974BF623783D1D00DC1599 /* liboffsetfinder64.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liboffsetfinder64.0.dylib; path = ../../../../usr/local/lib/liboffsetfinder64.0.dylib; sourceTree = "<group>"; };
 		879FE9DF2DDE161400654386 /* libfwkeyfetch.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libfwkeyfetch.0.dylib; path = ../../../../usr/local/lib/libfwkeyfetch.0.dylib; sourceTree = "<group>"; };
-		87BCA5CF30B2C2C2006167DA /* libRamdiskPatcher.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libRamdiskPatcher.0.dylib; path = ../../../../usr/local/lib/libRamdiskPatcher.0.dylib; sourceTree = "<group>"; };
-		87BCA5D230B2C2CE006167DA /* libramdisk.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libramdisk.0.dylib; path = ../../../../usr/local/lib/libramdisk.0.dylib; sourceTree = "<group>"; };
 		87DE5F342CA0002A00F854BD /* iBootPatcher */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = iBootPatcher; sourceTree = BUILT_PRODUCTS_DIR; };
 		87DE5F3E2CA000A700F854BD /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
 		87DE5F462CA00D1600F854BD /* ra1nsn0w_defs.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; name = ra1nsn0w_defs.hpp; path = include/ra1nsn0w/ra1nsn0w_defs.hpp; sourceTree = SOURCE_ROOT; };
@@ -294,19 +288,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2A5B338B2A55E1C600763907 /* libplist-2.0.4.dylib in Frameworks */,
 				2A5B33882A55E1B400763907 /* libimg1tool.0.dylib in Frameworks */,
-				87BCA5D030B2C2C2006167DA /* libRamdiskPatcher.0.dylib in Frameworks */,
 				2A5B33842A55E19D00763907 /* libimg3tool.0.dylib in Frameworks */,
 				2A5B33912A55E1E700763907 /* libgeneral.0.dylib in Frameworks */,
 				2A4C88242DF7F6FB0010BA7E /* libirecovery-1.0.5.dylib in Frameworks */,
 				2A5B33822A55E19100763907 /* libpatchfinder.0.dylib in Frameworks */,
-				2A54D4C12E2FCD3200161318 /* libcrypto.3.dylib in Frameworks */,
 				2A5B33862A55E1A700763907 /* libimg4tool.0.dylib in Frameworks */,
-				87BCA5D330B2C2CE006167DA /* libramdisk.0.dylib in Frameworks */,
+				2ACDBE0E30AB135C002DE42F /* libplist-2.0.12.dylib in Frameworks */,
 				2A5B338F2A55E1DC00763907 /* libfragmentzip.0.dylib in Frameworks */,
 				2A5B337D2A55E17400763907 /* libtsschecker.0.dylib in Frameworks */,
 				879FE9E42DDE1A3600654386 /* libfwkeyfetch.0.dylib in Frameworks */,
+				2ACDBE1130AB1367002DE42F /* libcrypto.4.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -385,8 +377,8 @@
 		87EBA7182376F39400AB878C /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				87BCA5D230B2C2CE006167DA /* libramdisk.0.dylib */,
-				87BCA5CF30B2C2C2006167DA /* libRamdiskPatcher.0.dylib */,
+				2ACDBE1030AB1367002DE42F /* libcrypto.4.dylib */,
+				2ACDBE0D30AB135C002DE42F /* libplist-2.0.12.dylib */,
 				2A9207BD307DBD3700B08BF1 /* libinsn.0.dylib */,
 				2A4C88262DF7F71B0010BA7E /* libcrypto.3.dylib */,
 				2A4C88232DF7F6FB0010BA7E /* libirecovery-1.0.5.dylib */,
@@ -741,7 +733,6 @@
 					WITH_PLUGIN_SUPPORT,
 					HAVE_MEMMEM,
 					WITH_PLUGIN_SUPPORT,
-					HAVE_RAMDISK_PATCHER,
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;

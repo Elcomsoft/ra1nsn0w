@@ -115,7 +115,8 @@ namespace tihmstar {
             Patchcfg kpatch_img3nor_checks = kPatchcfgNo;
             Patchcfg kpatch_lwvm = kPatchcfgNo;
             Patchcfg kpatch_sandbox_label_update_execve = kPatchcfgNo;
-            Patchcfg kpatch_proc_enforce_disable = kPatchcfgNo;        
+            Patchcfg kpatch_proc_enforce_disable = kPatchcfgNo;
+            Patchcfg kpatch_AOPfw_sigpatches = kPatchcfgNo;
             Patchcfg kpatch_raw_sep_romcmd = kPatchcfgNo;
             
             //TXM patches

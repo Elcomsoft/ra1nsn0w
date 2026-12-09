@@ -117,6 +117,7 @@ static struct option defaultLongopts[] = {
     { "kpatch-lwvm",                    optional_argument,      NULL,  0  },
     { "kpatch-sandbox-label-update-execve",optional_argument,   NULL,  0  },
     { "kpatch-proc-enforce-disable",    optional_argument,      NULL,  0  },
+    { "kpatch-AOPfw-sigpatches",        optional_argument,      NULL,  0  },
     { "sn0wsn0w",                       no_argument,            NULL,  0  },
 
     /* txm patches: */
@@ -249,6 +250,7 @@ static const char helpScreenKernelPatches[] =
 "      --kpatch-lwvm\t\t\t\tPatch LwVM to allow writeable rootfs\n" \
 "      --kpatch-sandbox-label-update-execve\tFix 'process-exec denied while updating label'\n" \
 "      --kpatch-proc-enforce-disable\t\tPatches proc_enforce var to zero\n" \
+"      --kpatch-AOPfw-sigpatches\t\t\tPatch kernel to ignore bad AOPfw signature\n" \
 "      --sn0wsn0w\t\t\t\tApply generic kernelpatches\n" \
 "\n";
 
@@ -421,7 +423,8 @@ static bool defaultparseArgument(launchConfig &cfg, std::string curopt, const ch
     else parsePatchConfig("kpatch-img3nor-checks",kpatch_img3nor_checks);
     else parsePatchConfig("kpatch-lwvm",kpatch_lwvm);
     else parsePatchConfig("kpatch-sandbox-label-update-execve",kpatch_sandbox_label_update_execve);
-    else parsePatchConfig("kpatch-proc-enforce-disable",kpatch_proc_enforce_disable);    
+    else parsePatchConfig("kpatch-proc-enforce-disable",kpatch_proc_enforce_disable);
+    else parsePatchConfig("kpatch-AOPfw-sigpatches",kpatch_AOPfw_sigpatches);
     else parsePatchConfig("kpatch-setuid",kpatch_setuid);
     else parsePatchConfig("kpatch-tfp0",kpatch_tfp0);
     else parsePatchConfig("kpatch-tfp-unrestrict",kpatch_tfp_unrestrict);

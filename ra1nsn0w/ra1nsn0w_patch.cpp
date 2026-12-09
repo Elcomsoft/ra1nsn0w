@@ -388,6 +388,7 @@ int ra1nsn0w::patchFuncKernel(void *kernelBuf, size_t kernelBufSize, bootconfig 
         addKernelpatch(kpatch_lwvm, get_lwvm_rw_patch, "get_lwvm_rw_patch");
         addKernelpatch(kpatch_sandbox_label_update_execve, get_sandbox_label_update_execve_patch, "get_sandbox_label_update_execve_patch");
         addKernelpatch(kpatch_proc_enforce_disable, get_proc_enforce_disable_patch, "get_proc_enforce_disable_patch");
+        addKernelpatch(kpatch_AOPfw_sigpatches, get_AOP_fw_signature_patch, "get_AOP_fw_signature_patch");
         addKernelpatch(kpatch_raw_sep_romcmd, get_raw_sep_romcmd_patch, "get_raw_sep_romcmd_patch");
     }
     
